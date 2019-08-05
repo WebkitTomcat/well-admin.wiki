@@ -6,11 +6,11 @@
 """
 # 用法
 
-python3 get_wiki_index.py
+python get_wiki_index.py
 
 或直接更新 home.md
 
-python3 get_wiki_index.py > home.md
+python get_wiki_index.py > home.md
 """
 
 
